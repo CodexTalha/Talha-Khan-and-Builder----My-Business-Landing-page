@@ -1,0 +1,503 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Talha &amp; Khan â€” Estate &amp; Builders | Architectural Heritage</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="container navbar">
+      <a href="#top" class="brand" aria-label="Talha and Khan Estate and Builders Home">
+        <svg class="brand-emblem" viewBox="0 0 44 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 44V20C4 10.0589 12.0589 2 22 2C31.9411 2 40 10.0589 40 20V44" stroke="#C59B47" stroke-width="2.2" />
+          <path d="M10 44V21C10 14.3726 15.3726 9 22 9C28.6274 9 34 14.3726 34 21V44" stroke="#C59B47" stroke-width="1.5" />
+          <path d="M22 9L13 38M22 9L31 38M15 28H29" stroke="#C59B47" stroke-width="1.5" />
+          <line x1="2" y1="44" x2="42" y2="44" stroke="#C59B47" stroke-width="2.2" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">TALHA &amp; KHAN</span>
+          <span class="brand-sub">ESTATE &amp; BUILDERS</span>
+        </div>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#craft">Our Craft</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#estimator">Cost Estimator</a></li>
+          <li><a href="#standards">Standards</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-gold nav-cta">Book Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">ESTABLISHED 1998 &bull; RESIDENTIAL &amp; CIVIC ARCHITECTURE</p>
+          <h1 class="hero-title">
+            Architectural Heritage<br /><span>Engineered for Generations</span>
+          </h1>
+          <p class="hero-subtitle">
+            Turnkey custom estates, earthquake-resistant RCC engineering, and traditional brick,
+            limestone, and timber masonry crafted to endure for centuries.
+          </p>
+          <div class="hero-actions">
+            <a href="#estimator" class="btn btn-gold">Estimate Your Build</a>
+            <a href="#portfolio" class="btn btn-outline-light">Explore Projects</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img class="villa-illustration" src="assets/hero-estate.jpg" alt="Grand brick and limestone estate with arched windows, a landscaped courtyard, and warm evening lights" fetchpriority="high" />
+
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              <span>145+ Completed Estates &bull; 10-Year Structural Warranty</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics-wrapper" aria-label="Company Track Record">
+      <div class="container">
+        <div class="metrics-bar">
+          <div class="metric-item">
+            <strong class="metric-number">28+</strong>
+            <span class="metric-label">Years Experience</span>
+          </div>
+          <div class="metric-item">
+            <strong class="metric-number">145+</strong>
+            <span class="metric-label">Villas Built</span>
+          </div>
+          <div class="metric-item">
+            <strong class="metric-number">10-Year</strong>
+            <span class="metric-label">Structural Warranty</span>
+          </div>
+          <div class="metric-item">
+            <strong class="metric-number">100%</strong>
+            <span class="metric-label">Transparent BOQ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="estimator">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">REAL-TIME BUDGETING TOOL</p>
+          <h2 class="section-title">Marla &amp; Kanal Construction Cost Estimator</h2>
+          <p class="section-desc">
+            Select your plot dimensions, finish specification, and story configuration to calculate
+            an instant turnkey or grey-structure engineering estimate.
+          </p>
+        </div>
+
+        <div class="estimator-card">
+          <div class="estimator-controls">
+            <div class="control-group">
+              <label class="control-label">Select Plot Size</label>
+              <div class="pill-row" role="group" aria-label="Plot Size Selector">
+                <button type="button" class="pill-btn" data-group="size" data-area="1125" data-label="5 Marla">
+                  5 Marla (1,125 sq.ft)
+                </button>
+                <button type="button" class="pill-btn" data-group="size" data-area="2250" data-label="10 Marla">
+                  10 Marla (2,250 sq.ft)
+                </button>
+                <button type="button" class="pill-btn is-active" data-group="size" data-area="4500" data-label="1 Kanal">
+                  1 Kanal (4,500 sq.ft)
+                </button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label">Construction Specification</label>
+              <div class="pill-row" role="group" aria-label="Construction Grade Selector">
+                <button type="button" class="pill-btn" data-group="grade" data-rate="2450" data-label="Grey Structure Only">
+                  Grey Structure Only
+                </button>
+                <button type="button" class="pill-btn is-active" data-group="grade" data-rate="4200" data-label="Turnkey Luxury Finish">
+                  Turnkey Luxury Finish
+                </button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label">Floors</label>
+              <div class="pill-row" role="group" aria-label="Floor Configuration Selector">
+                <button type="button" class="pill-btn" data-group="floors" data-multiplier="0.55" data-label="Single Story">
+                  Single Story
+                </button>
+                <button type="button" class="pill-btn is-active" data-group="floors" data-multiplier="1.0" data-label="Double Story">
+                  Double Story
+                </button>
+                <button type="button" class="pill-btn" data-group="floors" data-multiplier="1.35" data-label="Double Story + Basement">
+                  Double Story + Basement
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="estimator-summary" aria-live="polite">
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span>Estimated Covered Area:</span>
+                <strong id="outArea">4,500 sq.ft</strong>
+              </div>
+              <div class="summary-row">
+                <span>Base Rate:</span>
+                <strong id="outRate">Rs. 4,200/sq.ft</strong>
+              </div>
+              <div class="summary-divider"></div>
+              <div class="summary-row summary-highlight">
+                <span>Estimated Total:</span>
+                <strong class="gold-value" id="outTotal">PKR 18.90 Million</strong>
+              </div>
+              <div class="summary-row">
+                <span>Projected Timeline:</span>
+                <strong id="outTimeline">12â€“14 Months</strong>
+              </div>
+            </div>
+
+            <div class="breakdown-bars">
+              <div class="bar-item">
+                <span>Foundation</span>
+                <div class="bar-track">
+                  <div class="bar-fill" id="barFoundation" style="width: 68%;"></div>
+                </div>
+              </div>
+              <div class="bar-item">
+                <span>Structure</span>
+                <div class="bar-track">
+                  <div class="bar-fill" id="barStructure" style="width: 82%;"></div>
+                </div>
+              </div>
+              <div class="bar-item">
+                <span>Finishing</span>
+                <div class="bar-track">
+                  <div class="bar-fill" id="barFinishing" style="width: 90%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-gold btn-full" id="generateBoqBtn">
+              Generate Detailed BOQ
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="craft">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">CORE ARCHITECTURAL DISCIPLINES</p>
+          <h2 class="section-title">Craftsmanship Rooted in Structural Integrity</h2>
+          <p class="section-desc">
+            Every residence and commercial structure is supervised directly by licensed civil engineers
+            from soil testing to final hand-carved woodwork.
+          </p>
+        </div>
+
+        <div class="craft-grid">
+          <article class="craft-card">
+            <span class="craft-num">01</span>
+            <h3>Classical Custom Villas</h3>
+            <p>
+              Bespoke 5 Marla, 10 Marla, and 1â€“2 Kanal residences featuring arched limestone facades,
+              insulated double-glazed joinery, and private courtyard gardens.
+            </p>
+            <ul class="craft-list">
+              <li>Architectural 2D/3D Elevations</li>
+              <li>Seismic Zone-compliant RCC Design</li>
+              <li>Natural Cross-Ventilation Planning</li>
+            </ul>
+          </article>
+
+          <article class="craft-card">
+            <span class="craft-num">02</span>
+            <h3>Grey Structure &amp; Turnkey</h3>
+            <p>
+              Strict laboratory-tested concrete cubes, Grade-60 deformed steel, Margalla crush, and
+              first-class Awwal kiln brickwork with itemized stage billing.
+            </p>
+            <ul class="craft-list">
+              <li>Bitumen &amp; Crystalline Waterproofing</li>
+              <li>Concealed PPR &amp; Copper MEP Lines</li>
+              <li>Solid Ash &amp; Deodar Timber Doors</li>
+            </ul>
+          </article>
+
+          <article class="craft-card">
+            <span class="craft-num">03</span>
+            <h3>Commercial &amp; Civic Plazas</h3>
+            <p>
+              Multi-story corporate buildings, boutique retail arcades, and heritage restorations
+              delivered on fixed milestone schedules with zero hidden cost escalations.
+            </p>
+            <ul class="craft-list">
+              <li>Deep Raft &amp; Pile Foundation Works</li>
+              <li>Fire-Rated Lift Cores &amp; Stairwells</li>
+              <li>Dedicated Resident Site Engineer</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="portfolio-top">
+          <div>
+            <p class="section-eyebrow">SELECTED BUILT WORKS</p>
+            <h2 class="section-title">Signature Estates &amp; Landmarks</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter Portfolio Projects">
+            <button type="button" class="filter-btn is-active" data-filter="all">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="marla">5 &amp; 10 Marla</button>
+            <button type="button" class="filter-btn" data-filter="kanal">1 Kanal Villas</button>
+            <button type="button" class="filter-btn" data-filter="commercial">Commercial</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <article class="project-card" data-category="kanal">
+            <div class="project-banner banner-emerald">
+              <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Courtyard villa with landscaped garden" loading="lazy" />
+              <span class="project-tag">1 KANAL &bull; TURNKEY</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Sector F-7/2, Islamabad</span>
+                <span>2025</span>
+              </div>
+              <h3>The Margalla Courtyard Villa</h3>
+              <p>
+                6,400 sq.ft double-story limestone residence with hand-laid terracotta brickwork,
+                central fountain courtyard, and solid walnut interior paneling.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="marla">
+            <div class="project-banner banner-terracotta">
+              <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Classical family residence exterior" loading="lazy" />
+              <span class="project-tag">10 MARLA &bull; TURNKEY</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Bahria Enclave, Sector A</span>
+                <span>2025</span>
+              </div>
+              <h3>Dar-ul-Sukun Classical Residence</h3>
+              <p>
+                3,650 sq.ft neo-classical family home optimizing natural daylight, rooftop pergola
+                terrace, and energy-efficient cavity brick walls.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="commercial">
+            <div class="project-banner banner-slate">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Modern commercial office landmark" loading="lazy" />
+              <span class="project-tag">COMMERCIAL &bull; G+4 PLAZA</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Blue Area, Jinnah Avenue</span>
+                <span>2024</span>
+              </div>
+              <h3>Al-Mizan Heritage Chambers</h3>
+              <p>
+                18,500 sq.ft executive office and retail complex featuring sandstone cladding,
+                double-height arched arcade, and basement parking.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="standards">
+      <div class="container contact-grid" id="contact">
+        <div class="standards-info">
+          <p class="section-eyebrow">OUR QUALITY PROTOCOL</p>
+          <h2 class="section-title">How We Deliver Your Project Without Surprises</h2>
+          <p class="section-desc">
+            Whether you own a residential plot in Islamabad, Rawalpindi, or Peshawar, our engineering
+            desk prepares a complete structural and financial roadmap before excavation begins.
+          </p>
+
+          <div class="steps-list">
+            <div class="step-item">
+              <span class="step-badge">1</span>
+              <div>
+                <h4>Soil Bearing &amp; Plot Assessment</h4>
+                <p>Geotechnical soil test, CDA/society bylaw verification, and sun-path orientation study.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-badge">2</span>
+              <div>
+                <h4>Itemized Bill of Quantities (BOQ)</h4>
+                <p>Every bag of cement, ton of Grade-60 steel, and tile brand locked in writing.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-badge">3</span>
+              <div>
+                <h4>Weekly Progress &amp; Quality Logs</h4>
+                <p>Photo documentation, concrete slump tests, and transparent milestone payments.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Schedule an Architectural Consultation</h3>
+          <p class="form-sub">Receive a tailored BOQ and site visit appointment within 24 hours.</p>
+
+          <div class="boq-prefill-note" id="boqPrefillNote" hidden></div>
+
+          <form id="consultationForm">
+            <div class="form-group">
+              <label for="clientName">Full Name *</label>
+              <input type="text" id="clientName" name="clientName" placeholder="e.g., Muhammad Tariq" required />
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="clientPhone">Phone / WhatsApp *</label>
+                <input type="tel" id="clientPhone" name="clientPhone" placeholder="0300-1234567" required />
+              </div>
+              <div class="form-group">
+                <label for="plotSize">Plot Size</label>
+                <select id="plotSize" name="plotSize">
+                  <option value="5 Marla">5 Marla</option>
+                  <option value="10 Marla">10 Marla</option>
+                  <option value="1 Kanal" selected>1 Kanal</option>
+                  <option value="2 Kanal+">2 Kanal or Commercial</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="projectLocation">Plot Location / Sector *</label>
+              <input type="text" id="projectLocation" name="projectLocation" placeholder="e.g., Sector F-11, Islamabad" required />
+            </div>
+
+            <div class="form-group">
+              <label for="serviceType">Preferred Scope</label>
+              <select id="serviceType" name="serviceType">
+                <option value="Turnkey Luxury Finish" selected>Turnkey Luxury Construction</option>
+                <option value="Grey Structure Only">Grey Structure Execution</option>
+                <option value="Architectural Design Only">Architectural &amp; Structural Drawings</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-full">Request Site Visit &amp; BOQ</button>
+          </form>
+
+          <div class="form-success" id="formSuccess" hidden>
+            <strong>Consultation Request Confirmed.</strong>
+            <p id="formSuccessText"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <svg class="brand-emblem" viewBox="0 0 44 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 44V20C4 10.0589 12.0589 2 22 2C31.9411 2 40 10.0589 40 20V44" stroke="#C59B47" stroke-width="2.2" />
+            <path d="M10 44V21C10 14.3726 15.3726 9 22 9C28.6274 9 34 14.3726 34 21V44" stroke="#C59B47" stroke-width="1.5" />
+            <path d="M22 9L13 38M22 9L31 38M15 28H29" stroke="#C59B47" stroke-width="1.5" />
+            <line x1="2" y1="44" x2="42" y2="44" stroke="#C59B47" stroke-width="2.2" />
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">TALHA &amp; KHAN</span>
+            <span class="brand-sub">ESTATE &amp; BUILDERS</span>
+          </div>
+        </div>
+        <p class="footer-about">
+          PEC-registered civil engineering, traditional masonry, and custom residential construction
+          firm building enduring landmarks since 1998.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#craft">Our Craft</a></li>
+          <li><a href="#portfolio">Selected Portfolio</a></li>
+          <li><a href="#estimator">Cost Estimator</a></li>
+          <li><a href="#standards">Quality Standards</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Services</h4>
+        <ul class="footer-links">
+          <li><a href="#estimator">5 &amp; 10 Marla Custom Homes</a></li>
+          <li><a href="#estimator">1 &amp; 2 Kanal Luxury Villas</a></li>
+          <li><a href="#craft">Grey Structure Execution</a></li>
+          <li><a href="#craft">Commercial Plazas</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Head Office</h4>
+        <ul class="footer-contact">
+          <li>Suite 304, Margalla Arcade, F-11 Markaz, Islamabad</li>
+          <li>Mon â€“ Sat: 9:30 AM â€“ 6:30 PM</li>
+          <li>+92 (51) 222-8490</li>
+          <li>desk@talhakhanbuilders.pk</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p>&copy; 2026 Talha &amp; Khan Estate &amp; Builders. All rights reserved.</p>
+        <p>PEC Category C-4 Licensed &bull; Built with Semantic HTML &amp; Responsive CSS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js" defer></script>
+</body>
+</html>
+
+

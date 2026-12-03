@@ -548,7 +548,7 @@ ul {
 }
 
 .craft-list li::before {
-  content: "â–ª ";
+  content: "▪ ";
   color: var(--gold-accent);
 }
 
@@ -903,6 +903,22 @@ ul {
 }
 
 @media (max-width: 768px) {
+  .container {
+    width: min(100% - 32px, 1200px);
+  }
+
+  .navbar {
+    gap: 0.75rem;
+  }
+
+  .brand {
+    min-width: 0;
+  }
+
+  .nav-toggle {
+    flex-shrink: 0;
+  }
+
   .nav-toggle {
     display: flex;
   }
@@ -955,6 +971,28 @@ ul {
     border-radius: 0;
     width: 100%;
     justify-content: center;
+  }
+
+  .hero-grid > *,
+  .hero-visual,
+  .hero-frame {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .hero-title {
+    font-size: clamp(1.8rem, 8vw, 2.15rem);
+    overflow-wrap: anywhere;
+  }
+
+  .hero-subtitle {
+    font-size: 0.98rem;
+  }
+
+  .villa-illustration {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
   }
 }
 
